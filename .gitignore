@@ -1,0 +1,57 @@
+# Build directories
+build/
+builddir/
+_build/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.cproject
+.settings/
+
+# Compiled objects
+*.o
+*.a
+*.so
+*.lo
+*.la
+
+# Meson specific
+subprojects/
+meson-logs/
+meson-info/
+meson-private/
+
+# Environment files (contains API keys!)
+.env
+.env.local
+.env.*.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+
+# Debug logs
+*.log
+
+# Package files
+*.deb
+*.rpm
+*.flatpak
+*.snap
+
+# User cache
+.cache/

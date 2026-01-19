@@ -1,0 +1,156 @@
+/* Main Stylesheet for TypeCurrent */
+
+/* ================================
+   Font Cards
+   ================================ */
+
+fontcard {
+  background-color: alpha(@card_bg_color, 0.8);
+  border: 1px solid alpha(@borders, 0.5);
+  border-radius: 12px;
+  padding: 16px;
+  min-width: 180px;
+  min-height: 100px;
+  transition: all 150ms ease-out;
+}
+
+fontcard:hover {
+  background-color: @card_bg_color;
+  border-color: @accent_color;
+  box-shadow: 0 4px 12px alpha(black, 0.15);
+}
+
+fontcard:active {
+  background-color: alpha(@card_bg_color, 0.9);
+}
+
+fontcard:selected {
+  background-color: alpha(@accent_bg_color, 0.15);
+  border-color: @accent_bg_color;
+  box-shadow: 0 0 0 2px alpha(@accent_bg_color, 0.3);
+}
+
+fontcard .preview-text {
+  font-size: 48px;
+  min-height: 60px;
+}
+
+fontcard .heading {
+  font-weight: 600;
+  font-size: 12px;
+}
+
+fontcard .dim-label {
+  opacity: 0.6;
+  font-size: 10px;
+}
+
+/* ================================
+   Inspector
+   ================================ */
+
+inspector {
+  background-color: @sidebar_bg_color;
+  padding: 0;
+}
+
+inspector .title-2 {
+  font-weight: 800;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+inspector .dim-label {
+  transition: opacity 200ms ease;
+}
+
+textview.card {
+  font-size: 18px;
+  padding: 16px;
+  border-radius: 8px;
+  min-height: 120px;
+}
+
+/* ================================
+   Buttons
+   ================================ */
+
+button.pill {
+  transition: all 150ms ease-out;
+}
+
+button.pill:hover {
+  box-shadow: 0 2px 8px alpha(black, 0.15);
+}
+
+button.pill:active {
+  box-shadow: 0 1px 2px alpha(black, 0.1);
+}
+
+/* ================================
+   Grid Layout
+   ================================ */
+
+gridview > child {
+  padding: 4px;
+}
+
+gridview > child:focus {
+  outline: none;
+}
+
+/* ================================
+   Sidebar
+   ================================ */
+
+list {
+  background-color: transparent;
+}
+
+list > row {
+  transition: background-color 150ms ease-out;
+  border-radius: 8px;
+  margin: 2px 6px;
+}
+
+list > row:hover {
+  background-color: alpha(@card_bg_color, 0.5);
+}
+
+list > row:selected {
+  background-color: alpha(@accent_bg_color, 0.15);
+}
+
+list > row:active {
+  background-color: alpha(@accent_bg_color, 0.25);
+}
+
+/* ================================
+   Header Bar
+   ================================ */
+
+headerbar button {
+  transition: all 150ms ease-out;
+}
+
+headerbar button:hover {
+  background-color: alpha(@card_bg_color, 0.5);
+}
+
+/* ================================
+   Paned Handle
+   ================================ */
+
+paned > separator {
+  min-width: 6px;
+  background-color: transparent;
+  transition: background-color 200ms ease;
+}
+
+paned > separator:hover {
+  background-color: alpha(@accent_color, 0.3);
+}
+
+paned > separator:active {
+  background-color: alpha(@accent_color, 0.5);
+}

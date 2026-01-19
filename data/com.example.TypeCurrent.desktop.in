@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=TypeCurrent
+Comment=A high-performance font explorer
+Type=Application
+Exec=type-current
+Terminal=false
+Categories=Graphics;Utility;
+Icon=application-x-executable
+StartupNotify=true

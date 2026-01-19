@@ -1,0 +1,3 @@
+data/com.example.TypeCurrent.desktop.in
+src/main.c
+src/tc-window.c
